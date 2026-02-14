@@ -2,73 +2,374 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Sai Kalyan — Cloud / DevOps / SRE</title>
-  <style>
-    body{font-family:Arial, sans-serif;margin:0;background:#f6f7fb;color:#111}
-    .nav{position:sticky;top:0;background:#1f2937;color:#fff;padding:14px 24px}
-    .nav a{color:#fff;text-decoration:none;margin-right:16px;opacity:.9}
-    .wrap{max-width:980px;margin:0 auto;padding:48px 24px}
-    .hero{padding:70px 0}
-    h1{font-size:44px;margin:0 0 10px}
-    .subtitle{font-size:18px;color:#374151;margin:0 0 18px}
-    .links a{margin-right:14px}
-    .card{background:#fff;border-radius:14px;padding:28px;margin:18px 0;box-shadow:0 8px 20px rgba(0,0,0,.06)}
-    h2{margin:0 0 14px}
-    ul{margin:10px 0 0 18px}
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sai Kalyan | Cloud, DevOps & SRE Engineer</title>
+  <meta name="description" content="Portfolio and resume for Sai Kalyan, focused on Cloud, DevOps, and Site Reliability Engineering with measurable production impact." />
+  <meta name="keywords" content="Cloud Engineer, DevOps Engineer, SRE, Kubernetes, AWS, Azure, Terraform, CI/CD, Observability" />
+  <meta property="og:title" content="Sai Kalyan | Cloud, DevOps & SRE Engineer" />
+  <meta property="og:description" content="Cloud/DevOps/SRE portfolio with experience, impact metrics, projects, and certifications." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://saikalyancloud.github.io/" />
+  <meta property="og:image" content="https://saikalyancloud.github.io/preview.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Sai Kalyan",
+      "jobTitle": "Cloud / DevOps / SRE Engineer",
+      "url": "https://saikalyancloud.github.io/",
+      "sameAs": [
+        "https://github.com/saikalyancloud",
+        "https://www.linkedin.com/in/sai-kalyan0318"
+      ]
+    }
+  </script>
 </head>
 <body>
-  <div class="nav">
-    <a href="#about">About</a>
-    <a href="#experience">Experience</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#education">Education</a>
-  </div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <div class="wrap">
-    <section class="hero" id="hero">
-      <h1>Sai Kalyan</h1>
-      <p class="subtitle">Cloud / DevOps / SRE</p>
-      <div class="links">
-        <a href="mailto:youremail@gmail.com">Email</a>
-        <a href="https://github.com/saikalyancloud" target="_blank">GitHub</a>
-        <a href="https://linkedin.com/in/YOUR-LINKEDIN" target="_blank">LinkedIn</a>
+  <header class="site-header" role="banner">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#hero">Sai<span>Kalyan</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list">
+        <span class="sr-only">Toggle navigation</span> Menu
+      </button>
+      <ul id="nav-list" class="nav-list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#education">Education</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="hero" class="section hero" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="eyebrow">Cloud Platform Engineering • DevOps Automation • Site Reliability</p>
+        <h1 id="hero-title">SAI KALYAN</h1>
+        <p class="hero-role"><span id="typed"></span></p>
+        <p class="hero-summary">
+          Cloud/DevOps/SRE engineer focused on reliability, automation, and secure delivery at scale. I build production-ready platforms,
+          reduce operational toil, and improve deployment velocity through infrastructure automation and observability-led operations.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#experience">View Experience</a>
+          <a class="btn btn-ghost" href="#projects">See Projects</a>
+          <a class="btn btn-ghost" href="#certifications">Certifications</a>
+          <a class="btn btn-ghost" href="#education">Education</a>
+        </div>
+
+        <ul class="impact-grid" aria-label="Career highlights">
+          <li><strong>7+</strong><span>Years of Experience</span></li>
+          <li><strong>60%</strong><span>Faster Deployment Cycle</span></li>
+          <li><strong>35%</strong><span>Incident MTTR Reduction</span></li>
+          <li><strong>100+</strong><span>Production Services Managed</span></li>
+        </ul>
+
+        <ul class="contact-strip" aria-label="Contact links">
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1v3.5a1 1 0 0 1-1 1C12.52 22.02 2 11.5 2 3a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.24.2 2.45.57 3.57a1 1 0 0 1-.24 1.02z"/></svg>
+            <a href="tel:+13038825864">+1(303)882-5864</a>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v.4l10 6.25L22 6.4V6a2 2 0 0 0-2-2m0 4.3l-8 5-8-5V18a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2z"/></svg>
+            <a href="mailto:sai.kalyan0318@gmail.com">sai.kalyan0318@gmail.com</a>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.2-3.37-1.2-.46-1.17-1.12-1.49-1.12-1.49-.92-.63.07-.62.07-.62 1.02.07 1.56 1.05 1.56 1.05.9 1.55 2.36 1.1 2.94.84.09-.65.35-1.1.64-1.35-2.22-.25-4.56-1.11-4.56-4.92 0-1.09.39-1.98 1.03-2.67-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.9-1.29 2.74-1.02 2.74-1.02.56 1.38.21 2.4.1 2.65.64.69 1.03 1.58 1.03 2.67 0 3.82-2.35 4.66-4.58 4.9.36.31.69.92.69 1.86v2.75c0 .26.18.57.69.48A10 10 0 0 0 12 2"/></svg>
+            <a href="https://github.com/saikalyancloud" target="_blank" rel="noopener">github.com/saikalyancloud</a>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19 3a2.94 2.94 0 0 1 3 3v12a2.94 2.94 0 0 1-3 3H5a2.94 2.94 0 0 1-3-3V6a2.94 2.94 0 0 1 3-3h14M8.34 17.34V9.5H6.06v7.84h2.28M7.2 8.47a1.3 1.3 0 1 0 0-2.6 1.3 1.3 0 0 0 0 2.6m10.14 8.87v-4.22c0-2.25-1.2-3.3-2.8-3.3a2.43 2.43 0 0 0-2.2 1.21h-.06V9.5h-2.27v7.84h2.27v-4.13c0-1.09.21-2.15 1.56-2.15s1.36 1.26 1.36 2.22v4.06z"/></svg>
+            <a href="https://www.linkedin.com/in/sai-kalyan0318" target="_blank" rel="noopener">linkedin.com/in/sai-kalyan0318</a>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <section class="card" id="about">
-      <h2>About Me</h2>
-      <p>
-        Senior Cloud / DevOps Engineer focused on Kubernetes platforms, automation, and reliability.
-        (We’ll rewrite this cleanly for your background in the next step.)
-      </p>
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title">Professional Summary</h2>
+        <p class="lead reveal">
+          <strong>Senior SRE, DevOps, and Cloud Platform Engineer</strong> operating at nationwide scale across telco edge and
+          enterprise cloud environments, managing <strong>24,000+ edge clusters</strong> and
+          <strong>200+ multi-node Kubernetes platforms</strong>. Proven track record leading large-scale infrastructure migrations,
+          including VMware to Wind River modernization initiatives delivering <strong>$200M+</strong> in projected savings and
+          measurable availability gains.
+        </p>
+        <p class="lead reveal">
+          Specializes in production-grade platform engineering across <strong>Kubernetes, Amazon EKS, AKS</strong>, and hybrid cloud
+          architectures, with deep expertise in <strong>GitOps (ArgoCD), Terraform</strong>, and fleet-wide automation. Built
+          enterprise observability platforms using <strong>Prometheus, Cortex, Grafana</strong>, and
+          <strong>OpenTelemetry</strong>, reducing monitoring costs and improving MTTR across hundreds of services.
+        </p>
+        <p class="lead reveal">
+          Strong foundation in reliability engineering, disaster recovery, service mesh, autoscaling, and incident response,
+          consistently reducing operational toil by <strong>60-70%</strong> and sustaining <strong>99.9%+</strong> availability in
+          high-scale distributed systems.
+        </p>
+        <div class="grid three reveal">
+          <article class="mini-card">
+            <h3>Reliability</h3>
+            <p>SLI/SLO design, alert tuning, incident response, and postmortem-driven reliability improvements.</p>
+          </article>
+          <article class="mini-card">
+            <h3>Platform</h3>
+            <p>Kubernetes and cloud platform engineering with secure, reusable, and scalable infrastructure patterns.</p>
+          </article>
+          <article class="mini-card">
+            <h3>Delivery</h3>
+            <p>CI/CD acceleration via IaC, quality gates, policy checks, and safe deployment strategies.</p>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section class="card" id="experience">
-      <h2>Professional Experience</h2>
-      <ul>
-        <li><b>Boost Mobile</b> — Senior Cloud Engineer</li>
-        <li><b>Walmart Global Tech</b> — Senior DevOps Engineer</li>
-        <li><b>Axon Enterprise</b> — Site Reliability Engineer</li>
-      </ul>
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <div class="container">
+        <h2 id="experience-title">Experience</h2>
+
+        <article class="card reveal">
+          <header class="card-head">
+            <h3>Senior Cloud Engineer <span class="employer">| Boost Mobile</span></h3>
+            <span class="dates">Mar 2024 - Present</span>
+          </header>
+          <p class="muted">Denver, CO • Wireless Cloud Services</p>
+          <ul>
+            <li>Operated and automated a nationwide Open RAN 5G edge platform spanning <strong>200+</strong> multi-node Kubernetes clusters and <strong>24,000+</strong> single-node DU edge clusters across Mavenir and Samsung components, ensuring scalable and resilient telco-grade infrastructure.</li>
+            <li>Delivered <strong>24/7</strong> production support under strict SLAs, restoring service within SLA on <strong>95%+</strong> of critical site incidents across distributed edge regions.</li>
+            <li>Led major phases of the VMware to Wind River Cloud Platform migration, eliminating VMware operational overhead and driving a <strong>$200M+</strong> multi-year infrastructure cost reduction initiative across nationwide RAN environments.</li>
+            <li>Standardized fleet-wide deployment of <strong>Prometheus</strong>, <strong>Fluent Bit</strong>, and <strong>Twistlock</strong>, achieving <strong>100%</strong> observability and runtime security coverage across all edge clusters.</li>
+            <li>Engineered a custom Kubernetes operator to automate registry secret provisioning, eliminating <strong>90%+</strong> of manual onboarding errors and enforcing consistent image access policies at scale.</li>
+            <li>Implemented a Kubernetes validating admission webhook to enforce namespace and workload labeling standards, reducing misconfigured deployments by <strong>40%+</strong> and enabling uniform policy enforcement and observability.</li>
+            <li>Architected centralized multi-cluster access using <strong>Dex OIDC</strong>, RBAC, and private registries, reducing access-related incidents by <strong>35%</strong> while standardizing secure authentication across thousands of sites.</li>
+            <li>Built automated certificate expiry detection and renewal workflows across multi-region clusters, preventing <strong>100%</strong> of certificate-related production outages.</li>
+            <li>Led critical <strong>Rancher</strong> platform upgrades and resolved memory leak instability, improving management-cluster availability from <strong>99.5% to 99.9%</strong>.</li>
+            <li>Redesigned Rancher-based cluster provisioning workflows integrating RBAC enforcement and secure artifact storage, reducing cluster setup time by <strong>60%</strong> and eliminating configuration drift.</li>
+            <li>Automated high-risk operational workflows using <strong>Airflow</strong> DAGs and <strong>VMware TCA</strong>, reducing manual production toil by <strong>70%</strong> across Kubernetes lifecycle operations.</li>
+            <li>Designed and delivered CaaS Pathfinder to validate network paths between <strong>VMware TCA</strong> and vCenter, eliminating recurring outage classes caused by routing drift.</li>
+            <li>Provisioned production Kubernetes clusters through standardized <strong>VMware TCA</strong> automation, reducing cluster creation time from days to hours in large-scale on-prem telco environments.</li>
+            <li>Developed <strong>Ansible</strong> automation to reconfigure observability and security agents across arbitrary site sets, achieving a <strong>10×</strong> reduction in repetitive operational effort.</li>
+            <li>Built and standardized the <strong>Airflow</strong> automation platform with reusable DAG patterns and hardened base images, enabling cross-team adoption for scalable production automation.</li>
+            <li>Architected centralized secrets management using <strong>Vault</strong> and <strong>External Secrets Operator</strong>, unifying secret distribution nationwide and eliminating configuration drift across thousands of clusters.</li>
+            <li>Implemented <strong>OAuth2</strong> authentication for platform and ZTP services, unifying secure access controls with <strong>zero</strong> critical authentication regressions.</li>
+            <li>Executed zero-downtime regional cutovers and platform migrations, coordinating cross-functional teams to complete nationwide transitions with <strong>no customer-impacting outages</strong>.</li>
+            <li>Enforced fleet-wide Kubernetes policy automation including RBAC, placement rules, quotas, and pod security baselines, reducing misconfiguration-related incidents by <strong>45%</strong> across <strong>500+</strong> clusters and <strong>24K</strong> sites.</li>
+            <li>Designed and deployed production-grade <strong>Amazon EKS</strong> clusters using <strong>Terraform</strong> and GitOps workflows, implementing IRSA and managed node groups to support secure, scalable multi-environment workloads.</li>
+            <li>Architected secure multi-account <strong>AWS IAM</strong> and OIDC federation models for EKS access, reducing cross-team access issues by <strong>40%</strong> while standardizing RBAC enforcement.</li>
+            <li>Implemented an <strong>AWS</strong> observability stack using Amazon Managed Prometheus, <strong>Grafana</strong>, and <strong>CloudWatch</strong>, standardizing metrics and log aggregation across hybrid cloud and edge environments.</li>
+            <li>Built AI-driven first-level triage integrating chatbots with <strong>Grafana Loki</strong> and <strong>Mimir</strong>, auto-correlating logs and metrics to reduce manual triage effort by <strong>60%+</strong> across <strong>24,000+</strong> edge clusters.</li>
+            <li>Designed an LLM-powered log classification system on <strong>Grafana Loki</strong>, detecting recurring telco failure signatures and reducing alert fatigue by <strong>40%</strong> across edge environments.</li>
+          </ul>
+        </article>
+
+        <article class="card reveal">
+          <header class="card-head">
+            <h3>SRE / DevOps Engineer <span class="employer">| Walmart</span></h3>
+            <span class="dates">May 2023 - Mar 2024</span>
+          </header>
+          <p class="muted">Reston, VA • GIF (Global Integrated Fulfillment)</p>
+          <ul>
+            <li>Led disaster recovery automation for a large-scale retail platform, validating active/passive failover across SCUS-WUS regions and achieving a <strong>100%</strong> DR drill pass rate.</li>
+            <li>Engineered one-click deployment pipelines across multiple application rings, reducing deployment-related production incidents by <strong>35%</strong>.</li>
+            <li>Drove adoption of <strong>Istio</strong> and <strong>Linkerd</strong> service mesh across a microservices fleet, standardizing secure traffic routing and improving request success rates by <strong>25%</strong>.</li>
+            <li>Executed zero-downtime migrations from OneOps to <strong>Azure WCNP Kubernetes</strong>, orchestrating regional traffic cutovers without customer impact.</li>
+            <li>Implemented blue/green and canary release strategies using <strong>Flagger</strong>, reducing rollback frequency by <strong>30%</strong> through controlled traffic shifting.</li>
+            <li>Designed autoscaling strategies using HPA and request-based scaling, improving peak-time latency by <strong>20%</strong> while optimizing compute utilization.</li>
+            <li>Automated validation and controlled failover workflows for <strong>Cosmos DB</strong> and <strong>Azure SQL</strong>, reducing regional outage recovery risk by <strong>45%</strong>.</li>
+            <li>Stabilized <strong>Kafka/AMQ</strong> event pipelines by diagnosing consumer lag and DLQ patterns, reducing message-processing failures by <strong>30%</strong>.</li>
+            <li>Accelerated Java 17 and <strong>Spring Boot 3</strong> platform upgrades across services, delivering upgrades with <strong>zero</strong> customer-impacting regressions.</li>
+            <li>Reduced mean time to detect and diagnose production issues by <strong>35%</strong> using <strong>Dynatrace</strong> and <strong>Splunk</strong>, standardizing alert triage workflows.</li>
+            <li>Converted recurring incidents into automated runbooks and remediation scripts, decreasing repeat on-call noise by <strong>40%</strong>.</li>
+            <li>Delivered customer-facing self-service automation tools that reduced manual support requests by <strong>40%</strong> during store-level disruptions.</li>
+            <li>Maintained <strong>99.9%+</strong> service availability during assigned on-call rotations, restoring services within defined SLO/SLA targets.</li>
+            <li>Collaborated with CDN and edge networking teams using <strong>Akamai/Torbit</strong> integrations to stabilize global traffic routing during regional failover events.</li>
+          </ul>
+        </article>
+
+        <article class="card reveal">
+          <header class="card-head">
+            <h3>Site Reliability Engineer (Observability) <span class="employer">| Axon Enterprise Inc</span></h3>
+            <span class="dates">Mar 2021 - Apr 2023</span>
+          </header>
+          <p class="muted">Seattle, WA • OBID</p>
+          <ul>
+            <li>Architected and launched a Unified Observability Platform using <strong>Prometheus</strong>, <strong>Cortex</strong>, and <strong>Grafana</strong>, meeting FedRAMP High requirements and reducing monitoring spend by <strong>$300K/year</strong>.</li>
+            <li>Led migration from <strong>Datadog</strong> to PCG (Prometheus/Cortex/Grafana), delivering full metric parity, zero alert gaps, and seamless cutover across <strong>hundreds</strong> of microservices.</li>
+            <li>Provisioned and operated production <strong>AKS</strong> clusters supporting internal and customer-facing workloads with high availability and scalable capacity planning.</li>
+            <li>Deployed a Helm-based <strong>Jaeger</strong> distributed tracing stack, improving root-cause analysis and latency visibility across distributed systems.</li>
+            <li>Automated legacy monitoring onboarding via <strong>Puppet</strong> modules and custom exporters, achieving complete telemetry coverage across hybrid VM and Kubernetes environments.</li>
+            <li>Engineered end-to-end telemetry validation pipelines into <strong>Cortex</strong>, ensuring high-fidelity metrics ingestion at enterprise scale.</li>
+            <li>Extended the Anubis just-in-time access platform, reducing manual approval overhead and accelerating secure developer access workflows.</li>
+            <li>Built a programmatic telemetry management system using <strong>GrafanaLib (Python)</strong>, standardizing dashboards and alerts across multiple Grafana instances.</li>
+            <li>Introduced GitOps workflows for observability assets, enabling PR validation, CI checks, and version-controlled dashboards and alerts.</li>
+            <li>Standardized Kubernetes deployments using <strong>ArgoCD</strong> and <strong>Kustomize</strong>, delivering reusable base overlays and environment-specific GitOps configurations.</li>
+            <li>Drove organization-wide <strong>OpenTelemetry</strong> adoption, consolidating metrics and tracing into a unified collector architecture and reducing agent sprawl.</li>
+            <li>Scaled high-availability <strong>Prometheus</strong> environments through retention tuning, federation strategies, and scrape optimization to support enterprise-wide workloads.</li>
+            <li>Integrated Azure PaaS telemetry via <strong>Promitor</strong>, consolidating cloud-native metrics into the centralized observability platform.</li>
+            <li>Modernized logging infrastructure with the <strong>Splunk Operator</strong> and executed a SmartStore POC, improving scalability and storage cost efficiency.</li>
+            <li>Decommissioned legacy <strong>Nagios</strong>, migrating <strong>hundreds</strong> of checks into the PCG stack and eliminating persistent reliability gaps.</li>
+            <li>Refactored the PARB (Patching and Reboot) automation system, reducing manual patch cycles and removing legacy monitoring dependencies.</li>
+            <li>Standardized infrastructure provisioning across <strong>10+</strong> environments using <strong>Terraform</strong> and <strong>Terragrunt</strong>, reducing environment setup time from days to hours.</li>
+            <li>Implemented <strong>GitHub Actions</strong> PR pipelines enforcing tests, linting, and security checks, reducing post-merge hotfixes by <strong>30%</strong>.</li>
+            <li>Deployed <strong>SailPoint IdentityNow</strong> across production environments, improving identity governance and streamlining onboarding and offboarding workflows.</li>
+            <li>Led high-severity incident response within SLOs as part of the SRE on-call rotation, converting incident learnings into runbooks and preventive engineering fixes.</li>
+          </ul>
+        </article>
+
+        <article class="card reveal">
+          <header class="card-head">
+            <h3>DevOps Engineer <span class="employer">| T-Mobile</span></h3>
+            <span class="dates">Jul 2020 - Feb 2021</span>
+          </header>
+          <p class="muted">Seattle, WA • Data Platform</p>
+          <ul>
+            <li>Maintained <strong>99.9%+</strong> uptime across QA and development environments by operating core <strong>AWS</strong> infrastructure spanning EC2, VPC, EBS, and ELB services.</li>
+            <li>Automated recurring operational tasks using <strong>Shell</strong> and <strong>Python</strong>, reducing manual effort by <strong>40%</strong> across log cleanup, health checks, and service restarts.</li>
+            <li>Managed AMI creation, EBS snapshots, and Elastic IP lifecycles, improving environment reproducibility and recovery readiness.</li>
+            <li>Engineered and maintained <strong>Jenkins</strong> CI pipelines across multiple repositories, accelerating build frequency and stabilizing release workflows.</li>
+            <li>Containerized internal Java applications using <strong>Docker</strong>, reducing environment drift and deployment-related defects across development stages.</li>
+            <li>Defined infrastructure as code using <strong>Terraform</strong> for EC2, IAM, and Security Groups, improving provisioning consistency and eliminating manual configuration drift.</li>
+            <li>Contributed to early-stage AWS-to-Azure multi-cloud migration planning, mapping equivalent services and preparing baseline infrastructure templates.</li>
+            <li>Administered Linux servers across QA and development environments, improving system stability through structured patching and troubleshooting.</li>
+            <li>Improved incident detection time by <strong>35%</strong> through proactive monitoring and alerting with <strong>CloudWatch</strong> for infrastructure and application health.</li>
+            <li>Supported SaaS platform reliability by automating backup rotations and restoration tests, strengthening data integrity controls.</li>
+            <li>Enabled data analytics workflows by managing <strong>S3</strong> storage and ETL-related cronjobs, ensuring secure access and infrastructure readiness for pipeline execution.</li>
+          </ul>
+        </article>
+
+        <article class="card reveal">
+          <header class="card-head">
+            <h3>Cloud Engineer I <span class="employer">| JKS Soft Tech</span></h3>
+            <span class="dates">Mar 2017 - Jul 2018</span>
+          </header>
+          <p class="muted">India • Cloud Platform</p>
+          <ul>
+            <li>Provisioned and hardened <strong>Ubuntu</strong> and <strong>CentOS</strong> servers for development and production workloads, reducing environment setup time and improving system stability across releases.</li>
+            <li>Automated build and release pipelines using <strong>Jenkins</strong> and <strong>Maven</strong>, enabling repeatable QA builds across multiple <strong>Git</strong> repositories and reducing deployment failures.</li>
+            <li>Migrated on-premise workloads to <strong>AWS EC2</strong>, redesigning components to leverage managed services and secure <strong>VPC</strong>, subnet, and security group configurations.</li>
+            <li>Developed <strong>Shell</strong> and <strong>Python</strong> automation scripts for server maintenance and deployments, reducing manual operational effort and configuration errors.</li>
+            <li>Administered <strong>Apache</strong> and <strong>Tomcat</strong> web servers while implementing backup and restoration workflows, improving application availability and reducing downtime during incidents.</li>
+          </ul>
+        </article>
+      </div>
     </section>
 
-    <section class="card" id="skills">
-      <h2>Skills</h2>
-      <p>Kubernetes, Terraform, Argo CD, Prometheus/Grafana, AWS, Azure, CI/CD</p>
+    <section id="skills" class="section" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 id="skills-title">Skills Matrix</h2>
+        <div class="grid cards reveal">
+          <article class="mini-card">
+            <h3>Cloud</h3>
+            <p>AWS, Azure, VMware, Wind River Cloud Platform</p>
+          </article>
+          <article class="mini-card">
+            <h3>Containers</h3>
+            <p>Kubernetes, Docker, Helm, Rancher, Amazon EKS, AKS</p>
+          </article>
+          <article class="mini-card">
+            <h3>IaC & Automation</h3>
+            <p>Terraform, Terragrunt, Ansible, Puppet, ArgoCD, Airflow, Kustomize, GitOps, Shell, Bash, Python, Go.</p>
+          </article>
+          <article class="mini-card">
+            <h3>CI/CD</h3>
+            <p>GitHub Actions, Jenkins, CircleCI, GitLab CI</p>
+          </article>
+          <article class="mini-card">
+            <h3>Observability</h3>
+            <p>Prometheus, Cortex, Grafana, Datadog, Splunk, OpenTelemetry, Jaeger, Fluent Bit, Loki, Mimir, Dynatrace</p>
+          </article>
+          <article class="mini-card">
+            <h3>Security & Reliability</h3>
+            <p>External Secrets Operator, Dex, OAuth2, IAM, RBAC, Pod Security Standards, Twistlock</p>
+          </article>
+          <article class="mini-card">
+            <h3>Platform Services</h3>
+            <p>Vault, Argo Workflow, Ceph, Consul, Rook Ceph, Istio, Linkerd, Flagger, Envoy, Nginx</p>
+          </article>
+          <article class="mini-card">
+            <h3>Exposure</h3>
+            <p>Java, Ruby</p>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section class="card" id="projects">
-      <h2>Projects</h2>
-      <p>Add 2–4 strong projects here (we’ll format them like mini case studies).</p>
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title">Projects</h2>
+        <div class="grid cards reveal">
+          <article class="mini-card project">
+            <h3>Edge Access Bootstrapper</h3>
+            <p class="muted">Kubernetes, Dex OIDC, RBAC, Vault, External Secrets Operator, Python</p>
+            <p>Built an internal bootstrap workflow to onboard new edge clusters with baseline namespaces, service accounts, role bindings, and secret wiring in one run. This replaced manual day-1 setup steps that were error-prone across distributed sites.</p>
+            <p class="result">Result: Reduced new-cluster onboarding time from hours to under 20 minutes and cut access/config drift incidents by 35%.</p>
+          </article>
+          <article class="mini-card project">
+            <h3>Observability as Code Migration Kit</h3>
+            <p class="muted">Prometheus, Cortex, Grafana, GrafanaLib, GitHub Actions, Kustomize</p>
+            <p>Created a migration toolkit to move dashboards and alert rules from scattered manual configs to versioned Git repositories with PR checks. Added linting and policy checks so teams could ship observability changes safely without central bottlenecks.</p>
+            <p class="result">Result: Standardized dashboards/alerts across hundreds of services and reduced post-change alert breakage by 30%.</p>
+          </article>
+          <article class="mini-card project">
+            <h3>Regional Failover GameDay Runner</h3>
+            <p class="muted">Azure Kubernetes Service, Flagger, Shell, Python, Splunk, Dynatrace</p>
+            <p>Implemented a repeatable GameDay framework that validates active/passive failover, dependency health, and rollback safety before peak events. The workflow produces a run report with failed checkpoints and suggested remediations for each team.</p>
+            <p class="result">Result: Achieved consistent 100% DR drill completion with faster issue isolation during regional exercises.</p>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section class="card" id="education">
-      <h2>Education</h2>
-      <p>Add your education here.</p>
+    <section id="certifications" class="section" aria-labelledby="certifications-title">
+      <div class="container">
+        <h2 id="certifications-title">Certifications</h2>
+        <div class="grid cards reveal">
+          <article class="mini-card">
+            <h3>AWS Certified Solutions Architect - Associate</h3>
+            <p>Amazon Web Services</p>
+          </article>
+          <article class="mini-card">
+            <h3>Certified Kubernetes Administrator (CKA)</h3>
+            <p>Cloud Native Computing Foundation</p>
+          </article>
+        </div>
+      </div>
     </section>
-  </div>
+
+    <section id="education" class="section" aria-labelledby="education-title">
+      <div class="container">
+        <h2 id="education-title">Education</h2>
+        <article class="card reveal">
+          <h3>Master of Science in Computer Science</h3>
+          <p class="muted">University of Missouri - Kansas City • Kansas City, MO</p>
+          <p>Aug 2018 - May 2020</p>
+        </article>
+        <article class="card reveal">
+          <h3>Bachelor of Technology in Computer Science</h3>
+          <p class="muted">Jawaharlal Nehru Technological University • India</p>
+          <p>Jun 2014 - Apr 2018</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>© <span id="year"></span> Sai Kalyan. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="app.js" defer></script>
 </body>
 </html>
